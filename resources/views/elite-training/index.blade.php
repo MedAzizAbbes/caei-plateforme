@@ -2024,7 +2024,7 @@
       </ul>
 
       <div class="d-flex align-items-center gap-2">
-        <a href="{{ asset('assets/pdf/CAEI CATALOGUE.pdf') }}" target="_blank" rel="noopener noreferrer" class="btn-back-home d-none d-lg-flex" style="color: var(--gold-light); border-color: rgba(206,146,51,0.4); background: rgba(206, 146, 51, 0.1);">
+        <a href="{{ asset('assets/pdf/CAEI CATALOGUE fini 2027.pdf') }}" target="_blank" rel="noopener noreferrer" class="btn-back-home d-none d-lg-flex" style="color: var(--gold-light); border-color: rgba(206,146,51,0.4); background: rgba(206, 146, 51, 0.1);">
           <i class="bi bi-file-earmark-pdf-fill"></i> Catalogue
         </a>
         <a href="{{ route('home') }}" class="btn-back-home d-none d-lg-flex">
